@@ -19,7 +19,7 @@ yarn add blue-wing
 1. Header Contents
 1. Footer Contents
 1. HeadLine
-1. EyeCatch
+1. ParallaxImage
 1. Slider
 1. Link Button
 1. Responsive Table
