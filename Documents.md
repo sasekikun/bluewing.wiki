@@ -6,6 +6,12 @@ bluewing は`Vue.js`で作成した、`Vue.js`のためのUIコンポーネン�
 
 # 使い方
 ## インポート方法
+`blue-wing` という名前でライブラリが公開されています。
+例えば下記のようなコマンドでVueプロジェクトに追加してください。
+
+```
+yarn add blue-wing
+```
 
 ## コンポーネント一覧
 1. Header Contents
