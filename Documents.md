@@ -13,6 +13,8 @@ bluewing は`Vue.js`で作成した、`Vue.js`のためのUIコンポーネン�
 yarn add blue-wing
 ```
 
+※Nuxt.js には対応しておりません。
+
 ## コンポーネント一覧
 1. Header Contents
 1. Footer Contents
