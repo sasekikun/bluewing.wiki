@@ -4,7 +4,7 @@ bluewing は`Vue.js`で作成した、`Vue.js`のためのUIコンポーネン�
 # デモサイト
 製作中。近日公開予定です。
 
-## インポート方法
+# インポート方法
 `blue-wing` という名前でライブラリが公開されています。
 例えば下記のようなコマンドでVueプロジェクトに追加してください。
 
@@ -34,7 +34,7 @@ export default {
 </script>
 ```
 
-## コンポーネント一覧
+# コンポーネント一覧
 1. Header Contents
 1. Footer Contents
 1. HeadLine
