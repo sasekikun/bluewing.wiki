@@ -19,7 +19,7 @@ center, right, left どれかを指定
 ```
 <template>
   <div>
-    <HeadLine :text-color="'pink'" :font-size="'2em'" :text-align="'center'">NEWS!!!</HeadLine>
+    <HeadLine :text-color="'pink'" :font-size="'2em'" :text-align="'center'">見出しの文章</HeadLine>
   </div>
 </template>
 ```
