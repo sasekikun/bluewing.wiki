@@ -42,34 +42,34 @@
 ### 例
 
 ```
-    <template>
-      <div>
-        <slider :images="images" :images-width="250" :images-height="250" :images-margin-right="5" :duration="'7s'"/>
-      </div>
-    </template>
+<template>
+  <div>
+    <slider :images="images" :images-width="250" :images-height="250" :images-margin-right="5" :duration="'7s'"/>
+  </div>
+</template>
 
-    <script>
-    export default {
-      data() {
-        return {
-          images: [
-            {
-              url:
-                'static/images/image.jpg'
-            },
-            {
-              url: 'static/images/image2.jpg',
-              link: 'https://yahoo.co.jp'
-            },
-            {
-              url: 'static/images/image3.jpg',
-              link: 'https://www.google.co.jp/'
-            }
-          ]
-        }
+<script>
+  export default {
+    data() {
+      return {
+        images: [
+          {
+            url:
+              'static/images/image.jpg'
+          },
+          {
+            url: 'static/images/image2.jpg',
+            link: 'http://example.com/'
+          },
+          {
+            url: 'static/images/image3.jpg',
+            link: 'http://example.com/'
+          }
+        ]
       }
     }
-    </script>
+  }
+</script>
 ```
 
 ### 留意点
